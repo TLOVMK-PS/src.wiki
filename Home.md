@@ -1,1 +1,1 @@
-Welcome to the src wiki!
+wtf is this lel
